@@ -1,0 +1,11 @@
+.story{position:relative;height:300vh;background:#2e0818;color:#fdf6ee}
+section.story{overflow:visible}
+.story>span{position:absolute;top:0}.story>#how{top:105vh}
+.story__stick{position:sticky;top:0;height:100svh;overflow:hidden}
+.story img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.1);filter:blur(8px);transition:opacity 1s,transform 1.6s,filter 1s}
+.story img.on{opacity:1;transform:none;filter:none}
+.story__stick::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#2e0818 8%,#2e081855 60%,#2e081899)}
+.story__cards{position:absolute;z-index:1;inset-inline-start:6vw;bottom:10vh;width:min(520px,88vw);display:grid}
+.story article{grid-area:1/1;padding:28px;border:1px solid #f2a48d55;border-radius:24px;background:#3a0b1d99;backdrop-filter:blur(16px);opacity:0;transform:translateY(28px);transition:.6s}
+.story article.on{opacity:1;transform:none}
+.story h2{font-size:clamp(26px,4vw,44px);line-height:1.3}

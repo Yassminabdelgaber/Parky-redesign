@@ -1,0 +1,9 @@
+.bento{padding:96px 0;background:radial-gradient(circle at 80% 0,#8f2757,#3a0b1d 55%,#2e0818);color:#fdf6ee}
+.bento h2{font-size:clamp(28px,4vw,46px);margin-bottom:32px}
+.bento__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.bento__grid>*:nth-child(1),.bento__grid>*:nth-child(4){grid-column:span 2}
+.bento article{height:100%;min-height:220px;padding:28px;display:flex;flex-direction:column;justify-content:flex-end;border:1px solid #f2a48d40;border-radius:26px;background:radial-gradient(circle at var(--x,100%) var(--y,0),#f2a48d40,transparent 55%),#ffffff12;transition:transform .2s,border-color .3s}
+.bento article:hover{border-color:#f2a48d}
+.bento svg{width:52px;height:52px;margin-bottom:auto;fill:none;stroke:#f2a48d;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round}
+.bento h3{font-size:23px}.bento p{color:#f8e9ddcc}
+@media(max-width:700px){.bento{padding:64px 0}.bento__grid{grid-template-columns:1fr}.bento__grid>*{grid-column:auto!important}.bento article{min-height:180px}}
